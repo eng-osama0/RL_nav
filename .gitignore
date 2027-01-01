@@ -1,1 +1,32 @@
 Weekly-Reports/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+# ROS 2 and Isaac Lab generated files
+build/
+install/
+log/
+logs/
+outputs/
+runs/
+wandb/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.bag
+*.db3
+*.mcap
